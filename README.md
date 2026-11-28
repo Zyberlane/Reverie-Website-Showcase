@@ -6,7 +6,7 @@
 
 A digital experience adapted by Zyberlane.
 
-[Live Experience](https://reverie-website-zl.vercel.app/) ·
+[Live Experience](https://reverie-website-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
 </div>
@@ -60,7 +60,7 @@ Fully static output; self-hosted fonts via next/font.
 
 Explore the project at:
 
-[Visit Website](https://reverie-website-zl.vercel.app/)
+[Visit Website](https://reverie-website-zyberlane.vercel.app/)
 
 ## Source Code
 
